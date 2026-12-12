@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h2 class="page-title">Basic HTML</h2>
+
+  <!-- div that centers the form on the page -->
+  <div class="container">
+    <div class="card">
+      <div class="card-header">Create Account</div>
+
+      <form id="signup" action="#" method="post">
+        <div class="row">
+          <div class="field">
+            <label for="fname">First name *</label>
+            <input type="text" id="fname" placeholder="enter your first name" required />
+          </div>
+          <div class="field">
+            <label for="lname">Last name</label>
+            <input type="text" id="lname" placeholder="enter your last name" />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="email">Email*</label>
+            <input type="email" id="email" placeholder="enter your email" required />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="pw">Password *</label>
+            <input type="password" id="pw" placeholder="enter your password" required />
+          </div>
+          <div class="field">
+            <label for="cpw">Confirm Password *</label>
+            <input type="password" id="cpw" placeholder="enter your password again" required />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field choice">
+            <label>Gender:</label>
+            <div>
+              <label><input type="radio" name="gender" value="male" /> Male</label>
+              <label><input type="radio" name="gender" value="female" /> Female</label>
+            </div>
+          </div>
+          <div class="field choice">
+            <label>Hobbies</label>
+            <div>
+              <label><input type="checkbox" /> Music</label>
+              <label><input type="checkbox" /> Sports</label>
+              <label><input type="checkbox" /> Travel</label>
+              <label><input type="checkbox" /> Movies</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="source">Source of Income</label>
+            <select id="source">
+              <option>Employed</option>
+              <option>Self-employed</option>
+              <option>Student</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="income">Income</label>
+            <div class="income">
+              <input type="range" id="income" min="0" max="100" value="20"
+                     oninput="document.getElementById('out').textContent = this.value + 'K'" />
+              <span class="badge" id="out">20K</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="pic">Upload Profile Picture</label>
+            <input type="file" id="pic" accept="image/*" />
+          </div>
+          <div class="field">
+            <label for="age">Age</label>
+            <input type="number" id="age" value="18" min="0" />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="bio">Bio</label>
+            <textarea id="bio"></textarea>
+          </div>
+        </div>
+      </form>
+
+      <div class="card-footer">
+        <button type="submit" form="signup">Create</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
